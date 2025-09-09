@@ -1,0 +1,52 @@
+[0;1;31m●[0m gunicorn.service - Gunicorn daemon for OnTaksi
+     Loaded: loaded (/etc/systemd/system/gunicorn.service; enabled; vendor preset: enabled)
+     Active: [0;1;31mfailed[0m (Result: exit-code) since Sat 2025-03-01 20:04:00 MSK; 5s ago
+    Process: 92406 ExecStart=/var/www/ontaksi/.venv/bin/gunicorn --access-logfile /var/log/gunicorn/access.log --error-logfile /var/log/gunicorn/error.log --workers 3 --bind unix:/var/www/ontaksi/ontaksi.sock taxi_site.wsgi:application [0;1;31m(code=exited, status=203/EXEC)[0m
+   Main PID: 92406 (code=exited, status=203/EXEC)
+
+Mar 01 20:04:00 4304915-mr31445 systemd[1]: Started Gunicorn daemon for OnTaksi.
+Mar 01 20:04:00 4304915-mr31445 systemd[92406]: [0;1;31m[0;1;39m[0;1;31mgunicorn.service: Failed to execute command: No such file or directory[0m
+Mar 01 20:04:00 4304915-mr31445 systemd[92406]: [0;1;31m[0;1;39m[0;1;31mgunicorn.service: Failed at step EXEC spawning /var/www/ontaksi/.venv/bin/gunicorn: No such file or directory[0m
+Mar 01 20:04:00 4304915-mr31445 systemd[1]: [0;1;39m[0;1;31m[0;1;39mgunicorn.service: Main process exited, code=exited, status=203/EXEC[0m
+Mar 01 20:04:00 4304915-mr31445 systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mgunicorn.service: Failed with result 'exit-code'.[0m
+[0;1;32m●[0m gunicorn.service - Gunicorn daemon for OnTaksi
+     Loaded: loaded (/etc/systemd/system/gunicorn.service; enabled; vendor preset: enabled)
+     Active: [0;1;32mactive (running)[0m since Sat 2025-03-01 20:12:51 MSK; 221ms ago
+   Main PID: 92985 (gunicorn)
+      Tasks: 1 (limit: 1093)
+     Memory: 6.6M
+     CGroup: /system.slice/gunicorn.service
+             └─92985 /var/www/ontaksi/.venv/bin/python3 /var/www/ontaksi/.venv/bin/gunicorn --workers 3 --bind unix:/var/www/ontaksi/ontaksi.sock --access-logfile /var/log/gunicorn/access.log --error-logfile /var/log/gunicorn/error.log --log-level debug taxi_site.wsgi:application
+
+Mar 01 20:12:51 4304915-mr31445 systemd[1]: Started Gunicorn daemon for OnTaksi.
+[0;1;31m●[0m gunicorn.service - Gunicorn daemon for OnTaksi
+     Loaded: loaded (/etc/systemd/system/gunicorn.service; enabled; vendor preset: enabled)
+     Active: [0;1;31mfailed[0m (Result: exit-code) since Sat 2025-03-01 20:12:52 MSK; 12s ago
+    Process: 92985 ExecStart=/var/www/ontaksi/.venv/bin/gunicorn --workers 3 --bind unix:/var/www/ontaksi/ontaksi.sock --access-logfile /var/log/gunicorn/access.log --error-logfile /var/log/gunicorn/error.log --log-level debug taxi_site.wsgi:application [0;1;31m(code=exited, status=1/FAILURE)[0m
+   Main PID: 92985 (code=exited, status=1/FAILURE)
+
+Mar 01 20:12:52 4304915-mr31445 gunicorn[92985]:     self.stop()
+Mar 01 20:12:52 4304915-mr31445 gunicorn[92985]:   File "/var/www/ontaksi/.venv/lib/python3.8/site-packages/gunicorn/arbiter.py", line 395, in stop
+Mar 01 20:12:52 4304915-mr31445 gunicorn[92985]:     time.sleep(0.1)
+Mar 01 20:12:52 4304915-mr31445 gunicorn[92985]:   File "/var/www/ontaksi/.venv/lib/python3.8/site-packages/gunicorn/arbiter.py", line 241, in handle_chld
+Mar 01 20:12:52 4304915-mr31445 gunicorn[92985]:     self.reap_workers()
+Mar 01 20:12:52 4304915-mr31445 gunicorn[92985]:   File "/var/www/ontaksi/.venv/lib/python3.8/site-packages/gunicorn/arbiter.py", line 529, in reap_workers
+Mar 01 20:12:52 4304915-mr31445 gunicorn[92985]:     raise HaltServer(reason, self.WORKER_BOOT_ERROR)
+Mar 01 20:12:52 4304915-mr31445 gunicorn[92985]: gunicorn.errors.HaltServer: <HaltServer 'Worker failed to boot.' 3>
+Mar 01 20:12:52 4304915-mr31445 systemd[1]: [0;1;39m[0;1;31m[0;1;39mgunicorn.service: Main process exited, code=exited, status=1/FAILURE[0m
+Mar 01 20:12:52 4304915-mr31445 systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mgunicorn.service: Failed with result 'exit-code'.[0m
+[0;1;32m●[0m gunicorn.service - gunicorn daemon
+     Loaded: loaded (/etc/systemd/system/gunicorn.service; enabled; vendor preset: enabled)
+     Active: [0;1;32mactive (running)[0m since Wed 2025-04-09 20:16:04 MSK; 4s ago
+   Main PID: 4121 (gunicorn)
+      Tasks: 4 (limit: 1093)
+     Memory: 89.5M
+     CGroup: /system.slice/gunicorn.service
+             ├─4121 /usr/bin/python3.10 /usr/local/bin/gunicorn --workers 3 --bind 127.0.0.1:8000 --access-logfile /var/log/gunicorn/access.log --error-logfile /var/log/gunicorn/error.log --capture-output --log-level debug taxi_site.wsgi:application
+             ├─4126 /usr/bin/python3.10 /usr/local/bin/gunicorn --workers 3 --bind 127.0.0.1:8000 --access-logfile /var/log/gunicorn/access.log --error-logfile /var/log/gunicorn/error.log --capture-output --log-level debug taxi_site.wsgi:application
+             ├─4127 /usr/bin/python3.10 /usr/local/bin/gunicorn --workers 3 --bind 127.0.0.1:8000 --access-logfile /var/log/gunicorn/access.log --error-logfile /var/log/gunicorn/error.log --capture-output --log-level debug taxi_site.wsgi:application
+             └─4128 /usr/bin/python3.10 /usr/local/bin/gunicorn --workers 3 --bind 127.0.0.1:8000 --access-logfile /var/log/gunicorn/access.log --error-logfile /var/log/gunicorn/error.log --capture-output --log-level debug taxi_site.wsgi:application
+
+Apr 09 20:16:04 4304915-mr31445 systemd[1]: gunicorn.service: Succeeded.
+Apr 09 20:16:04 4304915-mr31445 systemd[1]: Stopped gunicorn daemon.
+Apr 09 20:16:04 4304915-mr31445 systemd[1]: Started gunicorn daemon.

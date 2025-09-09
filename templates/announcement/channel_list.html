@@ -1,0 +1,266 @@
+{% extends 'base.html' %}
+{% load custom_filters %}
+
+{% block title %}Каналлар рўйхати{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <!-- Sarlavha -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h3 class="fw-bold mb-1">Kanallar ro'yxati</h3>
+            <span class="badge bg-primary">
+                <i class="fas fa-list me-1"></i>
+                Jami: {{ channels|length }} ta kanal
+            </span>
+        </div>
+        <div class="d-flex gap-2">
+            {% if channels %}
+            <button id="selectAllBtn" class="btn btn-outline-primary me-2">
+                <i class="fas fa-check-square me-1"></i> Barchasini belgilash
+            </button>
+            <button id="deleteSelectedBtn" class="btn btn-danger me-2" style="display:none;">
+                <i class="fas fa-trash me-1"></i> Belgilanganlarni o'chirish
+            </button>
+            {% endif %}
+            <a href="{% url 'announcement:add_channel' %}" class="btn btn-primary">
+                <i class="fas fa-plus me-1"></i> Yangi kanal
+            </a>
+        </div>
+    </div>
+
+    {% if channels %}
+    <form id="channelsForm" method="post">
+        {% csrf_token %}
+        <div class="row g-4">
+            {% for channel in channels %}
+            <div class="col-md-6 col-lg-4 mb-3">
+                <div class="card h-100 channel-card">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div class="channel-info">
+                                <div class="form-check mb-1">
+                                    <input class="form-check-input channel-checkbox" type="checkbox" value="{{ channel.id }}" id="channel-{{ channel.id }}" name="selected_channels">
+                                    <label class="form-check-label card-title text-truncate" for="channel-{{ channel.id }}">
+                                        {{ channel.channel_id }}
+                                    </label>
+                                </div>
+                                <div class="small text-muted text-truncate channel-identifier">
+                                    {% if channel.channel_id|starts_with:'-100' %}
+                                        {{ channel.channel_id|remove_prefix:'-100' }}
+                                    {% elif channel.channel_id|starts_with:'@' %}
+                                        {{ channel.channel_id|remove_prefix:'@' }}
+                                    {% else %}
+                                        {{ channel.channel_id }}
+                                    {% endif %}
+                                </div>
+                            </div>
+                            <span class="badge {% if channel.is_active %}bg-success{% else %}bg-danger{% endif %} status-badge">
+                                {% if channel.is_active %}Faol{% else %}O'chirilgan{% endif %}
+                            </span>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <a href="{% url 'announcement:toggle_channel' channel.id %}" 
+                                class="btn {% if channel.is_active %}btn-warning{% else %}btn-success{% endif %} btn-sm action-btn mb-2">
+                                <i class="fas {% if channel.is_active %}fa-pause{% else %}fa-play{% endif %} me-1"></i>
+                                {% if channel.is_active %}To'xtatish{% else %}Yoqish{% endif %}
+                            </a>
+                            <div class="d-flex gap-2 mt-1">
+                                <a href="{% url 'announcement:edit_channel' channel.id %}" 
+                                    class="btn btn-primary btn-sm edit-btn"
+                                    title="Tahrirlash">
+                                    <i class="fas fa-edit"></i>
+                                </a>
+                                <a href="{% url 'announcement:delete_channel' channel.id %}" 
+                                    class="btn btn-danger btn-sm delete-btn" 
+                                    onclick="return confirm('Kanalni o\'chirmoqchimisiz?')"
+                                    title="O'chirish">
+                                    <i class="fas fa-trash"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </form>
+    {% else %}
+    <div class="text-center py-5">
+        <i class="fas fa-info-circle fa-2x text-muted mb-3"></i>
+        <h5 class="text-muted">Kanallar mavjud emas</h5>
+        <p class="text-muted small mb-4">Yangi kanal qo'shish uchun yuqoridagi tugmani bosing</p>
+        <a href="{% url 'announcement:add_channel' %}" class="btn btn-primary">
+            <i class="fas fa-plus me-1"></i> Yangi kanal qo'shish
+        </a>
+    </div>
+    {% endif %}
+</div>
+
+<style>
+.channel-card {
+    border-radius: 10px;
+    transition: all 0.2s ease;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    height: 100%;
+    margin-bottom: 20px;
+}
+
+.channel-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+}
+
+.channel-info {
+    width: 70%;
+}
+
+.card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 100%;
+}
+
+.channel-identifier {
+    font-family: monospace;
+    font-size: 0.85rem;
+    color: #6c757d;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.status-badge {
+    padding: 0.5em 0.8em;
+    font-weight: 500;
+    font-size: 0.75rem;
+    border-radius: 20px;
+}
+
+.action-btn {
+    width: 100%;
+    padding: 0.6rem 1rem;
+    font-weight: 500;
+    border-radius: 6px;
+}
+
+.edit-btn, .delete-btn {
+    flex: 1;
+    padding: 0.6rem 0;
+    font-weight: 500;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn {
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.btn-sm {
+    font-size: 0.9rem;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.row.g-4 {
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+.col-md-6, .col-lg-4 {
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.form-check-input {
+    cursor: pointer;
+}
+
+.form-check-label {
+    cursor: pointer;
+    padding-left: 5px;
+}
+</style>
+
+{% block extra_js %}
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const selectAllBtn = document.getElementById('selectAllBtn');
+        const deleteSelectedBtn = document.getElementById('deleteSelectedBtn');
+        const checkboxes = document.querySelectorAll('.channel-checkbox');
+        
+        if (selectAllBtn) {
+            selectAllBtn.addEventListener('click', function() {
+                const isAnyUnchecked = Array.from(checkboxes).some(checkbox => !checkbox.checked);
+                
+                checkboxes.forEach(checkbox => {
+                    checkbox.checked = isAnyUnchecked;
+                });
+                
+                updateDeleteButtonVisibility();
+                
+                // Tugma matnini o'zgartirish
+                if (isAnyUnchecked) {
+                    selectAllBtn.innerHTML = '<i class="fas fa-times-square me-1"></i> Belgilashni bekor qilish';
+                } else {
+                    selectAllBtn.innerHTML = '<i class="fas fa-check-square me-1"></i> Barchasini belgilash';
+                }
+            });
+        }
+        
+        // Checkboxlarni tinglovchi
+        checkboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', updateDeleteButtonVisibility);
+        });
+        
+        // O'chirish tugmasi
+        if (deleteSelectedBtn) {
+            deleteSelectedBtn.addEventListener('click', function() {
+                const selectedChannels = Array.from(checkboxes)
+                    .filter(checkbox => checkbox.checked)
+                    .map(checkbox => checkbox.value);
+                
+                if (selectedChannels.length === 0) {
+                    alert('Hech qanday kanal tanlanmagan');
+                    return;
+                }
+                
+                if (confirm(`${selectedChannels.length} ta kanalni o'chirishni tasdiqlaysizmi?`)) {
+                    // Formni yuborish
+                    const form = document.getElementById('channelsForm');
+                    
+                    // Amaliyot turi uchun hidden field qo'shish
+                    const actionInput = document.createElement('input');
+                    actionInput.type = 'hidden';
+                    actionInput.name = 'action';
+                    actionInput.value = 'delete_selected';
+                    form.appendChild(actionInput);
+                    
+                    // Formni yuborish uchun formAction o'rnatish
+                    form.action = '{% url "announcement:delete_selected_channels" %}';
+                    form.submit();
+                }
+            });
+        }
+        
+        function updateDeleteButtonVisibility() {
+            const anyChecked = Array.from(checkboxes).some(checkbox => checkbox.checked);
+            if (deleteSelectedBtn) {
+                deleteSelectedBtn.style.display = anyChecked ? 'block' : 'none';
+            }
+        }
+    });
+</script>
+{% endblock %}
+{% endblock %} 

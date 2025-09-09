@@ -1,0 +1,97 @@
+{% extends 'base.html' %}
+
+{% block title %}Profil sozlamalari{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body p-4">
+                    <h4 class="card-title mb-4">Profil sozlamalari</h4>
+                    
+                    <form method="post" enctype="multipart/form-data">
+                        {% csrf_token %}
+                        
+                        <div class="text-center mb-4">
+                            {% if user.profile.avatar %}
+                                <img src="{{ user.profile.avatar.url }}" 
+                                     alt="{{ user.username }}" 
+                                     class="rounded-circle mb-3"
+                                     style="width: 128px; height: 128px; object-fit: cover;">
+                            {% else %}
+                                <div class="avatar-circle mb-3" style="width: 128px; height: 128px; background-color: #FFB300; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+                                    <span class="avatar-text" style="font-size: 48px; color: white; font-weight: bold;">
+                                        {{ user.get_full_name|default:user.username|slice:":1"|upper }}
+                                    </span>
+                                </div>
+                            {% endif %}
+                            
+                            <div class="mb-3">
+                                <label for="avatar" class="form-label">Profil rasmi</label>
+                                <input type="file" class="form-control" id="avatar" name="avatar" accept="image/*">
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="first_name" class="form-label">Ism</label>
+                            <input type="text" class="form-control" id="first_name" name="first_name" value="{{ user.first_name }}">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="last_name" class="form-label">Familiya</label>
+                            <input type="text" class="form-control" id="last_name" name="last_name" value="{{ user.last_name }}">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" name="email" value="{{ user.email }}">
+                        </div>
+                        
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-warning">
+                                <i class="bi bi-check-lg me-2"></i>Saqlash
+                            </button>
+                            <a href="{% url 'announcement:profile' %}" class="btn btn-light">
+                                <i class="bi bi-x-lg me-2"></i>Bekor qilish
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .avatar-circle {
+        border-radius: 50%;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    
+    .form-control:focus {
+        border-color: #FFB300;
+        box-shadow: 0 0 0 0.25rem rgba(255, 179, 0, 0.25);
+    }
+    
+    .btn-warning {
+        background-color: #FFB300;
+        border-color: #FFB300;
+    }
+    
+    .btn-warning:hover {
+        background-color: #FFA000;
+        border-color: #FFA000;
+    }
+    
+    .btn-light {
+        background-color: #F8F9FA;
+        border-color: #DEE2E6;
+    }
+    
+    .btn-light:hover {
+        background-color: #E9ECEF;
+        border-color: #DEE2E6;
+    }
+</style>
+{% endblock %} 

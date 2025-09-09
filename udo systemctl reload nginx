@@ -1,0 +1,12 @@
+[0;1;31m×[0m gunicorn-clone.service - Gunicorn daemon for OnTaksi Clone
+     Loaded: loaded (/etc/systemd/system/gunicorn-clone.service; enabled; vendor preset: enabled)
+     Active: [0;1;31mfailed[0m (Result: exit-code) since Sun 2025-04-20 17:48:37 MSK; 4s ago
+    Process: 7977 ExecStart=/var/www/backend/ontaksi-clone/.venv/bin/gunicorn --config /var/www/backend/ontaksi-clone/gunicorn_config.py taxi_site.wsgi:application [0;1;31m(code=exited, status=203/EXEC)[0m
+   Main PID: 7977 (code=exited, status=203/EXEC)
+        CPU: 1ms
+
+Apr 20 17:48:37 4633907-mr31445 systemd[1]: Started Gunicorn daemon for OnTaksi Clone.
+Apr 20 17:48:37 4633907-mr31445 systemd[7977]: gunicorn-clone.service: Failed to locate executable /var/www/backend/ontaksi-clone/.venv/bin/gunicorn: No such file or directory
+Apr 20 17:48:37 4633907-mr31445 systemd[7977]: [0;1;31m[0;1;39m[0;1;31mgunicorn-clone.service: Failed at step EXEC spawning /var/www/backend/ontaksi-clone/.venv/bin/gunicorn: No such file or directory[0m
+Apr 20 17:48:37 4633907-mr31445 systemd[1]: [0;1;39m[0;1;31m[0;1;39mgunicorn-clone.service: Main process exited, code=exited, status=203/EXEC[0m
+Apr 20 17:48:37 4633907-mr31445 systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mgunicorn-clone.service: Failed with result 'exit-code'.[0m

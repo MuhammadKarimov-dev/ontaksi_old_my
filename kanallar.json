@@ -1,0 +1,731 @@
+[
+    {
+        "id": 7,
+        "channel_id": "@Andijon_Toshkent_Paxtaobod1",
+        "name": "1",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:49:26.435153",
+        "updated_at": "2025-04-09 16:41:01.777504"
+    },
+    {
+        "id": 9,
+        "channel_id": "@Andijon_toshkent_d",
+        "name": "4",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:50:16.482956",
+        "updated_at": "2025-04-09 16:41:02.788589"
+    },
+    {
+        "id": 10,
+        "channel_id": "@andijontoshkenttah_taksi",
+        "name": "5",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:50:33.680860",
+        "updated_at": "2025-04-09 16:41:03.429481"
+    },
+    {
+        "id": 11,
+        "channel_id": "@andijon_uz_news",
+        "name": "6",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:50:50.887776",
+        "updated_at": "2025-04-09 16:41:00.689616"
+    },
+    {
+        "id": 12,
+        "channel_id": "@andijon_toshkentu",
+        "name": "7",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:51:12.793812",
+        "updated_at": "2025-04-09 16:40:55.450586"
+    },
+    {
+        "id": 13,
+        "channel_id": "@Andijon_Toshkent_Taxi_Xizmati",
+        "name": "9",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:51:31.114515",
+        "updated_at": "2025-04-09 16:40:59.351174"
+    },
+    {
+        "id": 14,
+        "channel_id": "@toshkent_andijong_new",
+        "name": "10",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:51:48.393928",
+        "updated_at": "2025-04-09 16:40:58.176505"
+    },
+    {
+        "id": 15,
+        "channel_id": "@SHAXRIXON_TOSHKENT_BOZ",
+        "name": "11",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:52:05.722603",
+        "updated_at": "2025-04-09 16:40:56.820198"
+    },
+    {
+        "id": 16,
+        "channel_id": "@Andijon_Toshkent_Vodiy_Taxi",
+        "name": "12",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:52:26.164866",
+        "updated_at": "2025-04-09 16:41:04.537441"
+    },
+    {
+        "id": 17,
+        "channel_id": "@PAXTAOBOD_TOSHKENT_MADANIYAT",
+        "name": "13",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:52:43.277053",
+        "updated_at": "2025-04-09 16:41:09.792001"
+    },
+    {
+        "id": 18,
+        "channel_id": "@Andijon_Toshkenta",
+        "name": "14",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:53:01.993085",
+        "updated_at": "2025-04-09 16:41:08.191377"
+    },
+    {
+        "id": 19,
+        "channel_id": "@ANDIJON7979",
+        "name": "15",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:53:19.161668",
+        "updated_at": "2025-04-09 16:41:06.158959"
+    },
+    {
+        "id": 20,
+        "channel_id": "@Paytug_toshkent_izboskan",
+        "name": "16",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:53:34.748098",
+        "updated_at": "2025-04-09 16:40:54.291442"
+    },
+    {
+        "id": 21,
+        "channel_id": "@andijon_toshkentga1",
+        "name": "17",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:53:55.895272",
+        "updated_at": "2025-04-09 16:41:11.284028"
+    },
+    {
+        "id": 22,
+        "channel_id": "@andijon_toshkent_taxi2",
+        "name": "18",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:54:13.990289",
+        "updated_at": "2025-04-09 16:41:13.616140"
+    },
+    {
+        "id": 23,
+        "channel_id": "@ush_dustlik_toshkent_taksi",
+        "name": "19",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:54:58.236238",
+        "updated_at": "2025-03-01 17:54:58.236276"
+    },
+    {
+        "id": 24,
+        "channel_id": "@buloqboshi_toshkent_new",
+        "name": "21",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:55:17.717636",
+        "updated_at": "2025-03-01 17:55:17.717664"
+    },
+    {
+        "id": 25,
+        "channel_id": "@Andijon_Toshkent_Taksi_24_7",
+        "name": "22",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:55:34.405419",
+        "updated_at": "2025-03-01 17:55:34.405457"
+    },
+    {
+        "id": 26,
+        "channel_id": "@QURGONTEPA_TOSHKENT_JALAQUDUQ",
+        "name": "23",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:55:50.186122",
+        "updated_at": "2025-03-01 17:55:50.186152"
+    },
+    {
+        "id": 27,
+        "channel_id": "@XONOBOD_TOSHKENT_KORASUV",
+        "name": "24",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:56:06.924954",
+        "updated_at": "2025-03-01 17:56:06.924985"
+    },
+    {
+        "id": 28,
+        "channel_id": "@ANDIJON_TOSHKENT_TAKSI_z",
+        "name": "25",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:56:24.873487",
+        "updated_at": "2025-03-01 17:56:24.873520"
+    },
+    {
+        "id": 29,
+        "channel_id": "@asaka_toshkent_marhamat_z",
+        "name": "26",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:56:41.939062",
+        "updated_at": "2025-03-01 17:56:41.939233"
+    },
+    {
+        "id": 30,
+        "channel_id": "@Muhammadjon_odam_olish",
+        "name": "27",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:56:57.238873",
+        "updated_at": "2025-03-01 17:56:57.238905"
+    },
+    {
+        "id": 31,
+        "channel_id": "@Andijon_Toshkent_N1",
+        "name": "28",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:57:13.632168",
+        "updated_at": "2025-03-01 17:57:13.632194"
+    },
+    {
+        "id": 32,
+        "channel_id": "@xujaobod_toshkent_bulokboshi",
+        "name": "29",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:57:27.673099",
+        "updated_at": "2025-03-01 17:57:27.673127"
+    },
+    {
+        "id": 33,
+        "channel_id": "@BALIKCHI_TOSHKENT_CHINABOD_TAKSI",
+        "name": "30",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:57:45.611706",
+        "updated_at": "2025-03-15 15:41:41.168620"
+    },
+    {
+        "id": 35,
+        "channel_id": "@andijon_tashkenti_dostlik",
+        "name": "33",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 17:59:24.308676",
+        "updated_at": "2025-03-01 17:59:24.308715"
+    },
+    {
+        "id": 36,
+        "channel_id": "@toshkent_xojabod_bulagboshi",
+        "name": "35",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 18:00:01.981951",
+        "updated_at": "2025-03-01 18:00:01.982007"
+    },
+    {
+        "id": 37,
+        "channel_id": "@VODIY_TOSHKENT_TAXI",
+        "name": "36",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-01 18:05:24.034309",
+        "updated_at": "2025-03-01 18:05:24.034348"
+    },
+    {
+        "id": 38,
+        "channel_id": "@toshkent_andijonn3",
+        "name": "Andijon Toshkent",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-11 15:48:55.268240",
+        "updated_at": "2025-03-11 15:48:55.268268"
+    },
+    {
+        "id": 39,
+        "channel_id": "@toshkent_andijon3",
+        "name": "Andijon Toshkent",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-11 22:57:53.240666",
+        "updated_at": "2025-03-11 22:57:53.240692"
+    },
+    {
+        "id": 40,
+        "channel_id": "@andijon_toshkentl",
+        "name": "Yangi",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-21 14:30:50.150370",
+        "updated_at": "2025-03-21 14:30:50.150401"
+    },
+    {
+        "id": 41,
+        "channel_id": "@toshkentandijan600",
+        "name": "Yangi",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-21 14:50:08.979045",
+        "updated_at": "2025-03-21 14:50:08.979083"
+    },
+    {
+        "id": 42,
+        "channel_id": "@xodjaobod_toshkent600",
+        "name": "Yaxwi",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-21 14:50:34.544810",
+        "updated_at": "2025-03-21 14:50:34.544848"
+    },
+    {
+        "id": 43,
+        "channel_id": "@toshkent_buloqboshi600",
+        "name": "Yangi 2",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-21 14:50:56.546419",
+        "updated_at": "2025-03-21 14:50:56.546468"
+    },
+    {
+        "id": 44,
+        "channel_id": "@paxtaobod_toshkent600",
+        "name": "Yangi 3",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-21 14:51:19.623771",
+        "updated_at": "2025-03-21 14:51:19.623798"
+    },
+    {
+        "id": 45,
+        "channel_id": "@asaka_toshkent600",
+        "name": "Yangi 4",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-21 14:51:45.895997",
+        "updated_at": "2025-03-21 14:51:45.896025"
+    },
+    {
+        "id": 46,
+        "channel_id": "@qorgontepa_toshkent600",
+        "name": "Yangi 5",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-21 14:52:13.205642",
+        "updated_at": "2025-03-21 14:52:13.205666"
+    },
+    {
+        "id": 47,
+        "channel_id": "@asaka_andijon_toshkentt",
+        "name": "Elituvci",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-27 16:06:42.624272",
+        "updated_at": "2025-03-27 16:06:42.624298"
+    },
+    {
+        "id": 48,
+        "channel_id": "@izboskan_toshkentt",
+        "name": "23",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-27 16:07:22.355165",
+        "updated_at": "2025-03-27 16:07:22.355204"
+    },
+    {
+        "id": 49,
+        "channel_id": "@sharxon_toshkentt",
+        "name": "233",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-27 16:07:37.785728",
+        "updated_at": "2025-03-27 16:07:37.785766"
+    },
+    {
+        "id": 50,
+        "channel_id": "@marhamat_toshkentt",
+        "name": "234",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-27 16:08:10.765990",
+        "updated_at": "2025-03-27 16:08:10.766016"
+    },
+    {
+        "id": 51,
+        "channel_id": "@sharxon_toshkent1",
+        "name": "2355",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-27 16:08:36.989623",
+        "updated_at": "2025-03-27 16:08:36.989652"
+    },
+    {
+        "id": 52,
+        "channel_id": "@qorgontepa_qorasuv_toshkent",
+        "name": "24552",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-27 16:08:51.042693",
+        "updated_at": "2025-03-27 16:08:51.042719"
+    },
+    {
+        "id": 54,
+        "channel_id": "@andijon_toshkent0",
+        "name": "2322",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-27 16:10:05.654659",
+        "updated_at": "2025-03-27 16:10:05.654705"
+    },
+    {
+        "id": 55,
+        "channel_id": "@anjon_toshkent_taksiy_24_7",
+        "name": "2322",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-27 16:11:03.052592",
+        "updated_at": "2025-03-27 16:11:03.052621"
+    },
+    {
+        "id": 56,
+        "channel_id": "@Toshkent_Andijontaksii",
+        "name": "2344",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-27 16:11:20.347357",
+        "updated_at": "2025-03-27 16:11:20.347392"
+    },
+    {
+        "id": 57,
+        "channel_id": "@baliqchi_toshkentv",
+        "name": "2321",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-27 16:11:39.219912",
+        "updated_at": "2025-03-27 16:11:39.219949"
+    },
+    {
+        "id": 58,
+        "channel_id": "@tashkent_andijon1",
+        "name": "23334",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-27 16:33:19.017211",
+        "updated_at": "2025-03-27 16:33:19.017262"
+    },
+    {
+        "id": 59,
+        "channel_id": "@Andijon_toshken_taksi",
+        "name": "2333",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-03-27 16:43:06.899708",
+        "updated_at": "2025-03-27 16:43:06.899742"
+    },
+    {
+        "id": 60,
+        "channel_id": "@andijondan_toshkengataksi",
+        "name": "Yangi",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-04-04 15:47:07.417978",
+        "updated_at": "2025-04-04 15:47:07.418016"
+    },
+    {
+        "id": 63,
+        "channel_id": "@Toshkent_Andijon_N1",
+        "name": "Andijon Toshkent",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-04-21 15:36:08.449294",
+        "updated_at": "2025-04-21 15:36:08.449335"
+    },
+    {
+        "id": 64,
+        "channel_id": "@boston_toshkent_qorgontepa",
+        "name": "Andijon",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-04-24 18:19:49.567371",
+        "updated_at": "2025-04-24 18:19:49.567403"
+    },
+    {
+        "id": 65,
+        "channel_id": "@andijon_toshkent_safar",
+        "name": "Andijon",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-04-24 18:21:02.493218",
+        "updated_at": "2025-04-24 18:21:02.493248"
+    },
+    {
+        "id": 66,
+        "channel_id": "@toshkent_andijonc",
+        "name": "Andijon",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-04-24 18:21:49.238094",
+        "updated_at": "2025-04-24 18:21:49.238124"
+    },
+    {
+        "id": 67,
+        "channel_id": "@andijon_toshkent_taksio",
+        "name": "Andijon",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-04-24 18:22:38.047548",
+        "updated_at": "2025-04-24 18:22:38.047577"
+    },
+    {
+        "id": 68,
+        "channel_id": "@asaka_toshkent_taxxi",
+        "name": "Andijon",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-04-24 18:24:36.397654",
+        "updated_at": "2025-04-24 18:24:36.397692"
+    },
+    {
+        "id": 69,
+        "channel_id": "@shahrixon_toshkent_asaka",
+        "name": "Andijon",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-04-24 18:25:40.299678",
+        "updated_at": "2025-04-24 18:25:40.299715"
+    },
+    {
+        "id": 70,
+        "channel_id": "@andijon_toshkent4",
+        "name": "Andijon Toshkent",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-04-25 21:15:00.745866",
+        "updated_at": "2025-04-25 21:15:00.745896"
+    },
+    {
+        "id": 71,
+        "channel_id": "@Andijon_toshkent_taksi_uzb",
+        "name": "Andijon Toshkent",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-05-03 05:49:25.287107",
+        "updated_at": "2025-05-03 05:49:25.287140"
+    },
+    {
+        "id": 72,
+        "channel_id": "@toshkentandijon11",
+        "name": "Andijon Toshkent",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-05-03 12:21:05.654277",
+        "updated_at": "2025-05-03 12:21:05.654310"
+    },
+    {
+        "id": 73,
+        "channel_id": "@mkarimovdev",
+        "name": "Muhammad",
+        "type": "channel",
+        "is_active": 0,
+        "created_at": "2025-06-20 12:52:32.886112",
+        "updated_at": "2025-06-27 13:49:38.651159"
+    },
+    {
+        "id": 74,
+        "channel_id": "@Andijon_Toshkent_Taksil",
+        "name": "Hdie",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-06-30 07:08:35.733797",
+        "updated_at": "2025-06-30 07:08:35.733850"
+    },
+    {
+        "id": 75,
+        "channel_id": "@buloqboshi_toshkent_jalaquduq",
+        "name": "Aaa",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-01 17:53:07.982445",
+        "updated_at": "2025-07-01 17:53:07.982485"
+    },
+    {
+        "id": 76,
+        "channel_id": "@izboskan_toshkent_paxtaobod",
+        "name": "Aaaass",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-01 17:54:12.064105",
+        "updated_at": "2025-07-01 17:54:12.064136"
+    },
+    {
+        "id": 77,
+        "channel_id": "@xojaobod_buloqboshi_toshkent",
+        "name": "Aaaa",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-01 17:54:44.215017",
+        "updated_at": "2025-07-01 17:54:44.215054"
+    },
+    {
+        "id": 78,
+        "channel_id": "@qorgontepa_toshkent_xonobod",
+        "name": "Aaaa",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-01 17:55:10.083001",
+        "updated_at": "2025-07-01 17:55:10.083040"
+    },
+    {
+        "id": 79,
+        "channel_id": "@ulugnor_toshkent_boz",
+        "name": "Dddd",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-01 17:55:34.897578",
+        "updated_at": "2025-07-01 17:55:34.897617"
+    },
+    {
+        "id": 80,
+        "channel_id": "@oltinkol_chinobod_toshkent",
+        "name": "Asaa",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-01 17:55:59.529018",
+        "updated_at": "2025-07-01 17:55:59.529103"
+    },
+    {
+        "id": 81,
+        "channel_id": "@Marhamat_Toshkent1",
+        "name": "Aaaaa",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-01 17:56:34.584117",
+        "updated_at": "2025-07-01 17:56:34.584157"
+    },
+    {
+        "id": 82,
+        "channel_id": "@andijon_toshkent_taksislari",
+        "name": "Sssd",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-01 18:02:22.282327",
+        "updated_at": "2025-07-01 18:02:22.282363"
+    },
+    {
+        "id": 83,
+        "channel_id": "@toshkent_shahrixon_asaka",
+        "name": "Dddd",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-05 15:05:59.074049",
+        "updated_at": "2025-07-05 15:05:59.074099"
+    },
+    {
+        "id": 84,
+        "channel_id": "@andijon_toshkent_taksi_24",
+        "name": "Fugf",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-18 16:39:35.609320",
+        "updated_at": "2025-07-18 16:39:35.609354"
+    },
+    {
+        "id": 85,
+        "channel_id": "@Andijon_Toshkent_Vodiy_Taxilari",
+        "name": "Gfj",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-18 16:40:00.031393",
+        "updated_at": "2025-07-18 16:40:00.031422"
+    },
+    {
+        "id": 86,
+        "channel_id": "@marhamat_asaka_toshkent_taxi",
+        "name": "Dkv",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-19 10:17:57.429579",
+        "updated_at": "2025-07-19 10:17:57.429612"
+    },
+    {
+        "id": 87,
+        "channel_id": "@Vodiy_Toshkent_taxi_xizmatiN1",
+        "name": "Tuu",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-20 14:45:10.984498",
+        "updated_at": "2025-07-20 14:45:10.984535"
+    },
+    {
+        "id": 88,
+        "channel_id": "@ANDIJON_TOSHKENT_TAKSl",
+        "name": "Gog",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-20 14:47:06.372852",
+        "updated_at": "2025-07-27 07:24:06.327676"
+    },
+    {
+        "id": 89,
+        "channel_id": "@Toshkent150",
+        "name": "T ig",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-20 14:47:29.177286",
+        "updated_at": "2025-07-20 14:47:29.177315"
+    },
+    {
+        "id": 90,
+        "channel_id": "@andijon_toshkente",
+        "name": "Fji",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-23 17:04:37.112466",
+        "updated_at": "2025-07-23 17:04:37.112504"
+    },
+    {
+        "id": 91,
+        "channel_id": "@andijon_toshkent",
+        "name": "Solom 2222",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-27 07:22:44.526689",
+        "updated_at": "2025-07-27 07:22:44.526722"
+    },
+    {
+        "id": 92,
+        "channel_id": "@Toshkent_ANDIJON_170MING",
+        "name": "Fhh",
+        "type": "channel",
+        "is_active": 1,
+        "created_at": "2025-07-28 16:27:20.022468",
+        "updated_at": "2025-07-28 16:27:20.022512"
+    }
+]

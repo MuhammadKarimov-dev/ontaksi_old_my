@@ -1,0 +1,16 @@
+[0;1;31m●[0m gunicorn.service - gunicorn daemon for Pro Ontaksi
+     Loaded: loaded (/etc/systemd/system/gunicorn.service; enabled; vendor preset: enabled)
+     Active: [0;1;31mfailed[0m (Result: exit-code) since Wed 2025-04-16 13:50:21 MSK; 1h 4min ago
+    Process: 2639 ExecStart=/usr/local/bin/gunicorn --workers 3 --bind 0.0.0.0:8000 --access-logfile /var/log/gunicorn/access.log --error-logfile /var/log/gunicorn/error.log --capture-output --log-level debug taxi_site.wsgi:application [0;1;31m(code=exited, status=1/FAILURE)[0m
+   Main PID: 2639 (code=exited, status=1/FAILURE)
+
+Apr 16 13:50:21 4304915-mr31445 gunicorn[2639]:     self.setup(app)
+Apr 16 13:50:21 4304915-mr31445 gunicorn[2639]:   File "/usr/local/lib/python3.10/dist-packages/gunicorn/arbiter.py", line 92, in setup
+Apr 16 13:50:21 4304915-mr31445 gunicorn[2639]:     self.log = self.cfg.logger_class(app.cfg)
+Apr 16 13:50:21 4304915-mr31445 gunicorn[2639]:   File "/usr/local/lib/python3.10/dist-packages/gunicorn/glogging.py", line 193, in __init__
+Apr 16 13:50:21 4304915-mr31445 gunicorn[2639]:     self.setup(cfg)
+Apr 16 13:50:21 4304915-mr31445 gunicorn[2639]:   File "/usr/local/lib/python3.10/dist-packages/gunicorn/glogging.py", line 205, in setup
+Apr 16 13:50:21 4304915-mr31445 gunicorn[2639]:     self.logfile = open(cfg.errorlog, 'a+')
+Apr 16 13:50:21 4304915-mr31445 gunicorn[2639]: PermissionError: [Errno 13] Permission denied: '/var/log/gunicorn/error.log'
+Apr 16 13:50:21 4304915-mr31445 systemd[1]: [0;1;39m[0;1;31m[0;1;39mgunicorn.service: Main process exited, code=exited, status=1/FAILURE[0m
+Apr 16 13:50:21 4304915-mr31445 systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mgunicorn.service: Failed with result 'exit-code'.[0m
